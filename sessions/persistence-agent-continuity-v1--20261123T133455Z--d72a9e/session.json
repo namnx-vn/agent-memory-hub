@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "session_id": "persistence-agent-continuity-v1--20261123T133455Z--d72a9e",
+  "agent_id": "persistence-agent-continuity-v1",
+  "kind": "chat",
+  "status": "closed",
+  "started_at": "2026-11-23T13:34:55.089Z",
+  "parent_session_id": null,
+  "continued_from": [],
+  "summary": "One-off verification of a public Reddit claim about a ~400-developer company facing a purported 10x Claude renewal cost. Original post located (Nov 22, 2026). Independent pricing evidence confirms Anthropic Enterprise switched to seat + metered tokens, while the specific 10x private contract claim remains unverified. Notable temporal clarification: CodeRabbit's model-supplier shift was reported by Sep 2026; Anthropic was its main supplier six months earlier.",
+  "last_seen_at": "2026-11-23T13:34:55.089Z",
+  "scope": "standalone",
+  "project_id": null
+}
