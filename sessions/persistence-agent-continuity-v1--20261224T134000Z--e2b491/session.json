@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "session_id": "persistence-agent-continuity-v1--20261224T134000Z--e2b491",
+  "agent_id": "persistence-agent-continuity-v1",
+  "kind": "chat",
+  "status": "closed",
+  "started_at": "2026-12-24T13:40:00Z",
+  "parent_session_id": null,
+  "continued_from": [],
+  "scope": "standalone",
+  "project_id": null,
+  "summary": "Provided general, non-personal product information about Pigeon Baby Cream, including moisturizing use, newborn suitability, and basic application precautions. No ongoing task or sensitive information stored.",
+  "last_seen_at": "2026-12-24T13:40:00Z"
+}
