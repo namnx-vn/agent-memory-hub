@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "session_id": "persistence-agent-continuity-v1--20261225T021556Z--633df9",
+  "agent_id": "persistence-agent-continuity-v1",
+  "kind": "chat",
+  "status": "closed",
+  "started_at": "2026-12-25T02:15:56Z",
+  "parent_session_id": null,
+  "continued_from": [],
+  "summary": "Created a local Chrome Manifest V3 extension for selectively deleting loaded ChatGPT sidebar conversations. UI offers title search, opt-in selection, review, explicit XOA confirmation, sequential native-menu deletion, stop control, fail-safe halt, and zero token/API usage. Packaged ZIP for user download; JavaScript syntax and Chromium mock flow passed. Not verified on a live ChatGPT account.",
+  "last_seen_at": "2026-12-25T02:15:56Z",
+  "scope": "standalone",
+  "project_id": null
+}
