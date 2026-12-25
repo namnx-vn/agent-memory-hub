@@ -7,8 +7,8 @@
   "started_at": "2026-12-25T02:15:56Z",
   "parent_session_id": null,
   "continued_from": [],
-  "summary": "Built Chrome MV3 extension for selective deletion of ChatGPT sidebar chats. v1.1 changed typed XOA confirmation to checkbox. v1.2 handles hover-only ⋯ options by scrolling the exact chat into view, emitting hover events, waiting for the matching row action, and failing closed when missing; no other chat's menu is used. Local Chromium tests passed for existing button and hover-mounted button (unselected chat retained). Released chatgpt-bulk-select-delete-v1.2.zip. Not verified on live ChatGPT; synthetic events do not trigger trusted hardware hover in every UI.",
-  "last_seen_at": "2026-12-25T02:30:00Z",
+  "summary": "Built ChatGPT Chrome MV3 extension for selected bulk chat deletion. v1.3 adds optional same-origin DELETE requests with server session token resolved at run time after explicit confirmation, account routing from session JWT claim, attachment-deletion flags, sequential queue and fail-closed behavior on any error. Previous native hover/menu mode retained as manual fallback. No credentials from copied request were embedded or stored. Local syntax, archive and mocked Chromium tests passed; production ChatGPT not tested. Packaged /mnt/data/chatgpt-bulk-select-delete-v1.3.zip.",
+  "last_seen_at": "2026-12-25T02:44:00Z",
   "scope": "standalone",
   "project_id": null
 }
