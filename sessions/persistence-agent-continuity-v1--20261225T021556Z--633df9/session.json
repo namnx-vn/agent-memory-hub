@@ -7,8 +7,8 @@
   "started_at": "2026-12-25T02:15:56Z",
   "parent_session_id": null,
   "continued_from": [],
-  "summary": "Created a local Chrome Manifest V3 extension for selectively deleting loaded ChatGPT sidebar conversations. UI offers title search, opt-in selection, review, explicit XOA confirmation, sequential native-menu deletion, stop control, fail-safe halt, and zero token/API usage. Packaged ZIP for user download; JavaScript syntax and Chromium mock flow passed. Not verified on a live ChatGPT account.",
-  "last_seen_at": "2026-12-25T02:15:56Z",
+  "summary": "Built a local Chrome MV3 extension for selective deletion of ChatGPT sidebar conversations, including selection, filter, review, stop and safe native-menu workflow. User reported confirm XOA text field could not receive typing. Released v1.1 replacing typed confirmation with checkbox acknowledgment, preserving disabled delete until checked and resetting upon reopen; corrected preview ordered-list indentation. Chromium mock test verified chosen chat deleted and unselected chat retained; not tested on live ChatGPT.",
+  "last_seen_at": "2026-12-25T02:25:00Z",
   "scope": "standalone",
   "project_id": null
 }
